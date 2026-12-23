@@ -1,18 +1,18 @@
 :root {
-  --bg: #faf7f2;
-  --bg-alt: #f3ede4;
+  --bg: #faf7fc;
+  --bg-alt: #f2ecf7;
   --surface: #ffffff;
-  --ink: #1f1a17;
-  --muted: #6f645b;
-  --gold: #b89352;
-  --gold-dark: #947238;
-  --gold-soft: #e6d7bd;
-  --border: #e5dccf;
-  --danger: #9f3a3a;
+  --ink: #261833;
+  --muted: #6d5c7c;
+  --gold: #c9a45c;
+  --gold-dark: #9c7834;
+  --gold-soft: #e8d8b7;
+  --border: #e3d9ec;
+  --danger: #a23b62;
   --font-serif: "Cormorant Garamond", Georgia, "Times New Roman", serif;
   --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   --radius: 10px;
-  --shadow: 0 18px 45px rgba(31, 26, 23, 0.08);
+  --shadow: 0 18px 45px rgba(38, 24, 51, 0.09);
   --transition: 0.25s ease;
 }
 
@@ -72,7 +72,7 @@ select {
   position: sticky;
   top: 0;
   z-index: 40;
-  background: rgba(250, 247, 242, 0.92);
+  background: rgba(250, 247, 252, 0.92);
   backdrop-filter: blur(12px);
   border-bottom: 1px solid var(--border);
 }
@@ -279,8 +279,8 @@ select {
   display: flex;
   align-items: center;
   overflow: hidden;
-  background: linear-gradient(125deg, #1b1613 0%, #2d231c 55%, #3d2e22 100%);
-  color: #f8f3eb;
+  background: linear-gradient(125deg, #1a0f26 0%, #2f1a45 55%, #4a2868 100%);
+  color: #f8f3fc;
 }
 
 .hero-media {
@@ -463,11 +463,11 @@ select {
   color: var(--gold-dark);
 }
 
-.cat-necklaces { background: linear-gradient(145deg, #efe6d8, #e0cfb5); }
-.cat-earrings { background: linear-gradient(145deg, #f1ece4, #dcd2c4); }
-.cat-rings { background: linear-gradient(145deg, #ebe2d5, #d5c2a6); }
-.cat-bracelets { background: linear-gradient(145deg, #f3ebe0, #e3d3bc); }
-.cat-bridal { background: linear-gradient(145deg, #e7ded4, #cfc0af); }
+.cat-necklaces { background: linear-gradient(145deg, #efe8f7, #dfd0ee); }
+.cat-earrings { background: linear-gradient(145deg, #f3edf7, #e2d5eb); }
+.cat-rings { background: linear-gradient(145deg, #ece3f4, #d6c3e6); }
+.cat-bracelets { background: linear-gradient(145deg, #f4edf6, #e5d2ea); }
+.cat-bridal { background: linear-gradient(145deg, #e9dff2, #d2bfe2); }
 
 .category-card h3 {
   font-family: var(--font-serif);
@@ -666,7 +666,7 @@ select {
 .story-frame {
   aspect-ratio: 4 / 4.4;
   border-radius: 14px;
-  background: linear-gradient(155deg, #2b221c 0%, #4b3928 100%);
+  background: linear-gradient(155deg, #241336 0%, #4d2a6e 100%);
   color: #f3e6cf;
   display: flex;
   flex-direction: column;
@@ -721,8 +721,8 @@ select {
 
 /* Lookbook */
 .lookbook {
-  background: linear-gradient(120deg, #261e18, #443325);
-  color: #f7f0e4;
+  background: linear-gradient(120deg, #221233, #4a2669);
+  color: #f8f3fc;
   padding: 5.5rem 0;
   text-align: center;
 }
@@ -827,8 +827,8 @@ select {
 
 /* Footer */
 .site-footer {
-  background: #1b1613;
-  color: #e7ddd0;
+  background: #1a0f26;
+  color: #e9dff2;
   padding: 4rem 0 2rem;
 }
 
