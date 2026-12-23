@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aurelia — Fine Jewellery for Women</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Announcement Bar -->
+  <div class="announcement-bar">
+    Complimentary insured shipping &amp; signature gift box on orders over $150 &bull; 30-day effortless returns
+  </div>
+
+  <!-- Header -->
+  <header class="site-header" id="siteHeader">
+    <div class="header-inner container">
+      <button class="icon-btn mobile-menu-btn" id="mobileMenuBtn" aria-label="Open menu">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+
+      <a href="#" class="brand-logo">AURELIA</a>
+
+      <nav class="main-nav" id="mainNav" aria-label="Primary Navigation">
+        <a href="#categories">Collections</a>
+        <a href="#shop">Shop All</a>
+        <a href="#story">Craftsmanship</a>
+        <a href="#lookbook">Lookbook</a>
+        <a href="#footer">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-btn" id="searchToggleBtn" aria-label="Search jewellery">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+            <circle cx="11" cy="11" r="7"></circle>
+            <line x1="20" y1="20" x2="16.5" y2="16.5"></line>
+          </svg>
+        </button>
+        <button class="icon-btn badge-btn" id="wishlistToggleBtn" aria-label="Open wishlist">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+            <path d="M12 20.5s-7.5-4.5-9.5-9C1 8.2 3.2 4.5 6.8 4.5c2 0 3.7 1.1 5.2 2.8 1.5-1.7 3.2-2.8 5.2-2.8 3.6 0 5.8 3.7 4.3 7-2 4.5-9.5 9-9.5 9z"></path>
+          </svg>
+          <span class="badge" id="wishlistCount">0</span>
+        </button>
+        <button class="icon-btn badge-btn" id="cartToggleBtn" aria-label="Open shopping bag">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+            <path d="M6 7h12l1.5 13h-15L6 7z"></path>
+            <path d="M9 7a3 3 0 0 1 6 0"></path>
+          </svg>
+          <span class="badge" id="cartCount">0</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Search Bar Dropdown -->
+    <div class="search-panel" id="searchPanel" hidden>
+      <div class="container search-panel-inner">
+        <input
+          type="search"
+          id="searchInput"
+          placeholder="Search rings, pearl earrings, gold necklaces, bridal sets..."
+          autocomplete="off"
+        />
+        <button class="text-btn" id="searchCloseBtn">Close</button>
+      </div>
+      <div class="container search-results" id="searchResults"></div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer Nav -->
+  <div class="mobile-nav-overlay" id="mobileNavOverlay" hidden>
+    <div class="mobile-nav-drawer">
+      <div class="mobile-nav-head">
+        <span class="brand-logo">AURELIA</span>
+        <button class="icon-btn" id="mobileNavClose" aria-label="Close menu">&times;</button>
+      </div>
+      <nav class="mobile-nav-links">
+        <a href="#categories">Collections</a>
+        <a href="#shop">Shop All</a>
+        <a href="#story">Craftsmanship</a>
+        <a href="#lookbook">Lookbook</a>
+        <a href="#footer">Contact</a>
+      </nav>
+    </div>
+  </div>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="hero-media">
+        <div class="hero-art">
+          <div class="hero-glow"></div>
+          <svg class="hero-jewel-svg" viewBox="0 0 420 420" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <circle cx="210" cy="210" r="155" stroke="rgba(218,187,125,0.28)" stroke-width="1"/>
+            <circle cx="210" cy="210" r="118" stroke="rgba(218,187,125,0.45)" stroke-width="1.2"/>
+            <path d="M210 68 L232 188 L352 210 L232 232 L210 352 L188 232 L68 210 L188 188 Z" stroke="rgba(232,205,148,0.65)" stroke-width="1.3" fill="rgba(218,187,125,0.06)"/>
+            <circle cx="210" cy="210" r="24" fill="rgba(232,205,148,0.18)" stroke="rgba(232,205,148,0.9)" stroke-width="1.5"/>
+          </svg>
+        </div>
+      </div>
+      <div class="container hero-content">
+        <p class="eyebrow">The Solstice Collection &bull; 2026</p>
+        <h1>Timeless radiance, crafted for every chapter.</h1>
+        <p class="hero-subtitle">
+          Heirloom-quality 18k gold vermeil, freshwater pearls, and ethically sourced diamonds designed to move effortlessly from daylight to evening.
+        </p>
+        <div class="hero-actions">
+          <a href="#shop" class="btn btn-primary">Explore Collection</a>
+          <a href="#story" class="btn btn-outline">Our Craftsmanship</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Trust Strip -->
+    <section class="trust-strip">
+      <div class="container trust-grid">
+        <div class="trust-item">
+          <strong>18K Recycled Gold</strong>
+          <span>Hypoallergenic &amp; tarnish-resistant</span>
+        </div>
+        <div class="trust-item">
+          <strong>Conflict-Free Stones</strong>
+          <span>Responsibly sourced diamonds &amp; pearls</span>
+        </div>
+        <div class="trust-item">
+          <strong>2-Year Warranty</strong>
+          <span>Complimentary cleaning &amp; care</span>
+        </div>
+        <div class="trust-item">
+          <strong>Gift-Ready Packaging</strong>
+          <span>Velvet keepsake box included</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Categories -->
+    <section class="section" id="categories">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Browse by Silhouette</p>
+            <h2>Shop by Category</h2>
+          </div>
+          <a href="#shop" class="link-underline">View all pieces</a>
+        </div>
+
+        <div class="category-grid">
+          <button class="category-card" data-filter="Necklaces">
+            <div class="category-art cat-necklaces">
+              <span class="cat-icon">&#10023;</span>
+            </div>
+            <h3>Necklaces</h3>
+            <p>Chains, pendants &amp; pearls</p>
+          </button>
+          <button class="category-card" data-filter="Earrings">
+            <div class="category-art cat-earrings">
+              <span class="cat-icon">&#9671;</span>
+            </div>
+            <h3>Earrings</h3>
+            <p>Sculptural hoops &amp; drops</p>
+          </button>
+          <button class="category-card" data-filter="Rings">
+            <div class="category-art cat-rings">
+              <span class="cat-icon">&#9675;</span>
+            </div>
+            <h3>Rings</h3>
+            <p>Solitaires &amp; stacking bands</p>
+          </button>
+          <button class="category-card" data-filter="Bracelets">
+            <div class="category-art cat-bracelets">
+              <span class="cat-icon">&#10040;</span>
+            </div>
+            <h3>Bracelets</h3>
+            <p>Cuffs &amp; delicate bangles</p>
+          </button>
+          <button class="category-card" data-filter="Bridal">
+            <div class="category-art cat-bridal">
+              <span class="cat-icon">&#10022;</span>
+            </div>
+            <h3>Bridal</h3>
+            <p>Modern heirloom sets</p>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Shop / Product Grid -->
+    <section class="section section-tinted" id="shop">
+      <div class="container">
+        <div class="section-head shop-head">
+          <div>
+            <p class="eyebrow">Curated Designs</p>
+            <h2>Signature Pieces</h2>
+          </div>
+          <div class="shop-controls">
+            <div class="filter-tabs" id="filterTabs" role="tablist" aria-label="Filter jewellery by category">
+              <button class="filter-tab active" data-filter="All">All</button>
+              <button class="filter-tab" data-filter="Necklaces">Necklaces</button>
+              <button class="filter-tab" data-filter="Earrings">Earrings</button>
+              <button class="filter-tab" data-filter="Rings">Rings</button>
+              <button class="filter-tab" data-filter="Bracelets">Bracelets</button>
+              <button class="filter-tab" data-filter="Bridal">Bridal</button>
+            </div>
+            <select id="sortSelect" class="sort-select" aria-label="Sort products">
+              <option value="featured">Sort: Featured</option>
+              <option value="price-asc">Price: Low to High</option>
+              <option value="price-desc">Price: High to Low</option>
+              <option value="newest">Newest Arrivals</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="product-grid" id="productGrid"></div>
+      </div>
+    </section>
+
+    <!-- Brand Story -->
+    <section class="section" id="story">
+      <div class="container story-grid">
+        <div class="story-visual">
+          <div class="story-frame">
+            <div class="story-monogram">A</div>
+            <p class="story-caption">Hand-finished in small batches since 2018</p>
+          </div>
+        </div>
+        <div class="story-copy">
+          <p class="eyebrow">Our Craftsmanship</p>
+          <h2>Designed to be worn daily, treasured forever.</h2>
+          <p>
+            Every Aurelia piece begins as a hand-drawn sketch inspired by classical architecture and organic botanical forms. Our master artisans cast each silhouette in recycled 925 sterling silver before coating it in a thick layer of 18k solid gold vermeil.
+          </p>
+          <p>
+            We partner directly with family-run ateliers to ensure fair wages, zero-waste metal recycling, and conflict-free gemstones that shimmer with quiet confidence.
+          </p>
+          <div class="story-stats">
+            <div>
+              <strong>100%</strong>
+              <span>Recycled Gold &amp; Silver</span>
+            </div>
+            <div>
+              <strong>2.5&mu;m</strong>
+              <span>Thick Gold Vermeil</span>
+            </div>
+            <div>
+              <strong>4.9/5</strong>
+              <span>From 2,400+ Reviews</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Editorial Lookbook Banner -->
+    <section class="lookbook" id="lookbook">
+      <div class="container lookbook-inner">
+        <div>
+          <p class="eyebrow">Editorial Feature</p>
+          <h2>The Golden Hour Edit</h2>
+          <p>Layering guides, pearl silhouettes, and sculptural statement pieces styled for sunlit afternoons and candlelit dinners.</p>
+          <a href="#shop" class="btn btn-primary" data-quick-filter="Bridal">Shop Bridal &amp; Occasion</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head centered">
+          <p class="eyebrow">In Their Words</p>
+          <h2>Loved by Women Everywhere</h2>
+        </div>
+        <div class="testimonial-grid">
+          <blockquote class="testimonial-card">
+            <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p>&ldquo;The Lumiere Pearl Drop Earrings feel impossibly light and look twice the price. I wore them to my sister&rsquo;s wedding and received endless compliments.&rdquo;</p>
+            <cite>&mdash; Meera S., Mumbai</cite>
+          </blockquote>
+          <blockquote class="testimonial-card">
+            <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p>&ldquo;I never take off my Celestine Stacking Ring. Six months in, the gold finish still looks just as warm and luminous as the day I unboxed it.&rdquo;</p>
+            <cite>&mdash; Claire H., London</cite>
+          </blockquote>
+          <blockquote class="testimonial-card">
+            <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p>&ldquo;The packaging alone feels like opening a love letter. Thoughtful, sustainable, and genuinely heirloom quality.&rdquo;</p>
+            <cite>&mdash; Sophia R., New York</cite>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="newsletter">
+      <div class="container newsletter-inner">
+        <p class="eyebrow">Private Access</p>
+        <h2>Enjoy 10% off your first piece</h2>
+        <p>Be the first to discover limited-edition drops, styling notes, and private showroom invitations.</p>
+        <form class="newsletter-form" id="newsletterForm">
+          <input type="email" id="newsletterEmail" placeholder="Enter your email address" required />
+          <button type="submit" class="btn btn-primary">Subscribe</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer" id="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#" class="brand-logo">AURELIA</a>
+        <p>Modern fine jewellery crafted for women who appreciate understated luxury and enduring beauty.</p>
+      </div>
+      <div>
+        <h4>Shop</h4>
+        <ul>
+          <li><a href="#shop">New Arrivals</a></li>
+          <li><a href="#shop">Necklaces</a></li>
+          <li><a href="#shop">Earrings</a></li>
+          <li><a href="#shop">Rings</a></li>
+          <li><a href="#shop">Bridal Edit</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Client Care</h4>
+        <ul>
+          <li><a href="#story">Jewellery Care Guide</a></li>
+          <li><a href="#story">Ring Sizing</a></li>
+          <li><a href="#footer">Shipping &amp; Returns</a></li>
+          <li><a href="#footer">2-Year Warranty</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Visit &amp; Contact</h4>
+        <ul>
+          <li>concierge@aureliajewels.com</li>
+          <li>+1 (800) 555-0194</li>
+          <li>Mon &ndash; Sat, 10:00 AM &ndash; 7:00 PM</li>
+          <li>Private appointments available</li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; 2026 Aurelia Fine Jewellery. All rights reserved.</p>
+      <p>Privacy Policy &bull; Terms of Service &bull; Accessibility</p>
+    </div>
+  </footer>
+
+  <!-- Shopping Bag Drawer -->
+  <div class="drawer-overlay" id="cartOverlay" hidden>
+    <aside class="drawer" role="dialog" aria-label="Shopping bag">
+      <div class="drawer-head">
+        <h3>Shopping Bag</h3>
+        <button class="icon-btn" id="cartCloseBtn" aria-label="Close shopping bag">&times;</button>
+      </div>
+      <div class="shipping-meter" id="shippingMeter">
+        <p id="shippingText">Add $150.00 more for complimentary shipping</p>
+        <div class="meter-track"><div class="meter-fill" id="meterFill"></div></div>
+      </div>
+      <div class="drawer-body" id="cartItems"></div>
+      <div class="drawer-foot">
+        <div class="subtotal-row">
+          <span>Subtotal</span>
+          <strong id="cartSubtotal">$0.00</strong>
+        </div>
+        <p class="drawer-note">Taxes &amp; shipping calculated at checkout.</p>
+        <button class="btn btn-primary btn-block" id="checkoutBtn">Proceed to Checkout</button>
+      </div>
+    </aside>
+  </div>
+
+  <!-- Wishlist Drawer -->
+  <div class="drawer-overlay" id="wishlistOverlay" hidden>
+    <aside class="drawer" role="dialog" aria-label="Saved pieces">
+      <div class="drawer-head">
+        <h3>Your Wishlist</h3>
+        <button class="icon-btn" id="wishlistCloseBtn" aria-label="Close wishlist">&times;</button>
+      </div>
+      <div class="drawer-body" id="wishlistItems"></div>
+    </aside>
+  </div>
+
+  <!-- Quick View Modal -->
+  <div class="modal-overlay" id="quickViewOverlay" hidden>
+    <div class="modal" role="dialog" aria-label="Product quick view">
+      <button class="icon-btn modal-close" id="quickViewClose" aria-label="Close">&times;</button>
+      <div class="modal-grid" id="quickViewContent"></div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
